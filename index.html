@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#14151a">
 <title>Калистеника — 3 тренировки + мобильность</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=8AJRLQYaoY6XhQOXO0LlmsTD3t6E6vP8Hcj5RpXebxgV0SMeGfSE-nKn_3l3AmvxLb1QSqcOKPE9MNKyA9PyjyYr0_z3ttqibgqgv2-zeHpbGa06n4YZlYctAQrASZNJjeWgp8TTQjSmu9VsQZfYQ8G7ZFCVlOB0HF6kfmEMiVc6-RkPPy0ONZZYMUZGaKr_WQvrlXnKGRVdl8xde16ooN4dLS9GnE-Is3gKFSZuEYGfozzbJkdPstOCZAImVxXMiw59NjUDgBcmeEfTvgXH3m2dMz6TuyiDwHRKwmAKFAphWoSbAFeIgXJKS4GpOSQC" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBeE56TTVZemcyT1RSbE5qSXdOR1prTURBd05qWXlNRGRtTm1GbVlUa3hOVEF5TWpjNU1UWTVOVFl3TVdNeU9Ua1NDeElIRVBtal91ampEeGdCJmZpbGVuYW1lPWluZGV4LXYzLmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+<style>
   :root{
     --bg:#14151a;
     --bg-grid: rgba(255,255,255,0.035);
@@ -21,6 +19,9 @@
     --legs:#C99A2E;
     --stretch:#3A9D78;
     --accent: var(--push);
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-display: 'Arial Narrow', 'Roboto Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
   html,body{margin:0;padding:0;overflow-x:hidden;}
@@ -30,14 +31,14 @@
       linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px) 0 0/28px 100%,
       var(--bg);
     color:var(--text);
-    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    font-family:var(--font-sans);
     min-height:100vh;
     padding-bottom:calc(60px + env(safe-area-inset-bottom, 0px));
     -webkit-text-size-adjust:100%;
   }
   .wrap{max-width:720px;margin:0 auto;padding:24px 16px 0;}
 
-  /* Скрытые радиокнопки — вкладки работают даже без JavaScript (iOS Files / Android HTML Viewer) */
+  /* Скрытые радиокнопки — вкладки работают без JavaScript и без внешних ресурсов */
   .tab-radio{
     position:absolute;
     opacity:0;
@@ -56,12 +57,12 @@
 
   header{padding:6px 4px 20px;border-bottom:1px solid var(--line);}
   .eyebrow{
-    font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-family:var(--font-mono);
     font-size:11.5px;letter-spacing:.12em;color:var(--muted);
     text-transform:uppercase;line-height:1.4;
   }
   h1{
-    font-family:'Oswald','Arial Narrow',Impact,sans-serif;
+    font-family:var(--font-display);
     font-weight:700;
     font-size:clamp(28px,7vw,40px);
     letter-spacing:.01em;
@@ -110,12 +111,13 @@
     margin:0 auto 6px;
     border:3px solid currentColor;
     display:flex;align-items:center;justify-content:center;
-    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-family:var(--font-mono);
     font-size:10.5px;font-weight:600;
     color:inherit;
   }
   .tab .code{
-    font-family:'Oswald','Arial Narrow',sans-serif;font-size:12.5px;
+    font-family:var(--font-display);font-size:12.5px;
+    font-weight:700;
     letter-spacing:.04em;text-transform:uppercase;
     display:block;color:var(--text);
     overflow:hidden;text-overflow:ellipsis;
@@ -157,9 +159,9 @@
   @keyframes fade{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}
 
   .day-title{
-    font-family:'Oswald','Arial Narrow',sans-serif;
+    font-family:var(--font-display);
     text-transform:uppercase;
-    font-size:22px;font-weight:600;
+    font-size:22px;font-weight:700;
     letter-spacing:.02em;
     margin-bottom:2px;
   }
@@ -182,13 +184,14 @@
     margin-bottom:6px;
   }
   .ex-name{
-    font-family:'Oswald','Arial Narrow',sans-serif;
+    font-family:var(--font-display);
+    font-weight:700;
     font-size:16px;letter-spacing:.01em;
     line-height:1.25;
   }
   .ex-tags{display:flex;gap:6px;align-items:center;margin-bottom:6px;flex-wrap:wrap;}
   .tag{
-    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-family:var(--font-mono);
     font-size:10.5px;
     border-radius:20px;
     padding:3px 9px;
@@ -198,7 +201,7 @@
   .tag-target{color:var(--bg);background:var(--accent);font-weight:600;}
   .tag-meta{color:var(--muted);background:var(--surface-2);border:1px solid var(--line);}
   .ex-sets{
-    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-family:var(--font-mono);
     font-size:15.5px;font-weight:600;
     text-align:right;color:var(--text);
     white-space:nowrap;
@@ -214,7 +217,7 @@
   }
   .priority{
     position:absolute;top:8px;right:8px;
-    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-family:var(--font-mono);
     font-size:9px;letter-spacing:.06em;
     color:var(--accent);
     background:rgba(255,255,255,0.04);
@@ -232,7 +235,8 @@
     padding:14px 15px;
   }
   summary{
-    font-family:'Oswald','Arial Narrow',sans-serif;
+    font-family:var(--font-display);
+    font-weight:700;
     text-transform:uppercase;
     font-size:14px;letter-spacing:.04em;
     cursor:pointer;color:var(--text);
@@ -242,13 +246,13 @@
   summary::marker{color:var(--muted);}
   .ref-grid{margin-top:14px;display:grid;gap:14px;}
   .ref-block h3{
-    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-family:var(--font-mono);
     font-size:11px;letter-spacing:.08em;text-transform:uppercase;
     color:var(--muted);margin:0 0 6px;
   }
   table{width:100%;border-collapse:collapse;font-size:13px;}
   td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top;}
-  td:first-child{color:var(--muted);white-space:nowrap;padding-right:12px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;}
+  td:first-child{color:var(--muted);white-space:nowrap;padding-right:12px;font-family:var(--font-mono);font-size:12px;}
   .ref-text{font-size:13px;color:var(--text);line-height:1.5;}
   .ref-text b{color:var(--muted);font-weight:500;}
 
@@ -344,7 +348,6 @@
         <div class="ex-how">Ноги на возвышении 40-60 см (скамья, бордюр) — это смещает нагрузку на верх груди. Руки чуть шире плеч, тело прямая линия, локти под углом ~45 градусов к корпусу. Опускайся под контролем, не проваливая поясницу.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Сведение резинки перед грудью</div>
           <div class="ex-sets">3×15-20</div>
@@ -366,7 +369,6 @@
         <div class="ex-how">Стоя или сидя, держи одну тяжёлую гантель обеими руками над головой (или по гантели в каждой руке). Локти смотрят вверх и не разъезжаются в стороны. Плавно опусти вес за голову до растяжения трицепса и выжми вверх.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Разгибание на трицепс с резинкой</div>
           <div class="ex-sets">3×12-15</div>
@@ -377,7 +379,6 @@
         <div class="ex-how">Резинка закреплена сверху (на турнике). Разгибать руки вниз до полного выпрямления локтя, локти прижаты к корпусу. Опускать плавно, 2 секунды.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Обратные скручивания</div>
           <div class="ex-sets">3×15-20</div>
@@ -388,6 +389,7 @@
         <div class="ex-how">Лёжа на спине (или на скамье), руки вдоль тела или держатся за опору над головой. Подтянуть колени к груди, отрывая таз от опоры, без рывка ногами. Опускать медленно.</div>
       </div>
     </section>
+
     <section class="day" id="day-back">
       <div class="day-title">СПИНА + БИЦЕПС</div>
       <div class="day-focus">Широчайшие / Задняя дельта / Бицепс / Предплечья / Пресс</div>
@@ -403,7 +405,6 @@
         <div class="ex-how">Вис на прямых руках, хват чуть шире плеч, резинка продета под колено или стопу. Подтянуться до подбородка выше перекладины, лопатки вниз-назад, без раскачивания. В последнем подходе: запрыгнуть вверх и опускаться 5 секунд (негатив).</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Подтягивания обратным хватом с резинкой</div>
           <div class="ex-sets">3×6-10</div>
@@ -414,7 +415,6 @@
         <div class="ex-how">Вис, хват обратный на ширине плеч, резинка под коленом или стопой. Подтянуться до подбородка выше перекладины, локти вниз к рёбрам. Хорошо включает широчайшие и бицепс.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Австралийские подтягивания</div>
           <div class="ex-sets">3×8-12</div>
@@ -447,7 +447,6 @@
         <div class="ex-how">Стоя, гантели в руках, ладони развёрнуты вперёд. Локти прижаты к корпусу. Поднять гантели к плечам без раскачивания спиной, задержать на секунду вверху и плавно опустить за 2-3 секунды.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Сгибание Зоттмана</div>
           <div class="ex-sets">3×10-12</div>
@@ -458,7 +457,6 @@
         <div class="ex-how">Поднять гантели обычным хватом (ладони вверх), в верхней точке развернуть кисти ладонями вниз и медленно опустить в этом положении. Отлично добивает бицепс и предплечья.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Подъём коленей в висе</div>
           <div class="ex-sets">3×8-15</div>
@@ -469,6 +467,7 @@
         <div class="ex-how">Вис на турнике на прямых руках. Подтянуть согнутые колени к груди, подкручивая таз вверх за счёт пресса, без раскачивания. Когда 15 повторов идут легко — поднимай прямые ноги до горизонтали.</div>
       </div>
     </section>
+
     <section class="day" id="day-legs">
       <div class="day-title">НОГИ + ПЛЕЧИ</div>
       <div class="day-focus">Сначала ноги (щадяще для коленей), затем плечи / Пресс</div>
@@ -484,7 +483,6 @@
         <div class="ex-how">Уличный тренажёр стоя: исходно нога прямая, плавно сгибаешь её назад к ягодицам. Несмотря на ощущение в икрах, главная рабочая мышца здесь — задняя поверхность бедра (бицепс бедра). Делай первым для безопасного прогрева коленей. Пауза 1 сек вверху, опускай за 2-3 сек.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Сведение ног (уличный тренажёр)</div>
           <div class="ex-sets">3×12-15</div>
@@ -506,7 +504,6 @@
         <div class="ex-how">Уличный тренажёр стоя на квадрицепс: нога изначально согнута назад, плавно разгибаешь её вперёд. Работай строго в комфортной безболезненной амплитуде, без резких рывков в нижней точке. Контролируй возврат ноги (2-3 сек).</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Ягодичный мост с гантелью / рюкзаком</div>
           <div class="ex-sets">3×12-15</div>
@@ -539,7 +536,6 @@
         <div class="ex-how">Лёгкие гантели, локти чуть согнуты. Поднять через стороны до уровня плеч, мизинец чуть выше большого пальца. Без рывка корпусом, опускать медленно.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Разведение резинки перед грудью</div>
           <div class="ex-sets">3×20-25</div>
@@ -550,7 +546,6 @@
         <div class="ex-how">Резинка в вытянутых перед грудью руках, хват на ширине плеч. Развести руки в стороны до касания резинкой груди, лопатки сводятся. Корпус неподвижен. Чем короче хват, тем тяжелее.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Боковая планка</div>
           <div class="ex-sets">3×30-45 сек/ст.</div>
@@ -561,11 +556,11 @@
         <div class="ex-how">Упор на предплечье и стопу сбоку, тело прямая линия, таз не проваливать. Держать на время, затем сменить сторону.</div>
       </div>
     </section>
+
     <section class="day" id="day-stretch">
       <div class="day-title">МОБИЛЬНОСТЬ И ЭЛАСТИЧНОСТЬ</div>
       <div class="day-focus">15–20 мин на коврике · от затеканий, для лёгкости и подвижности всех суставов · бережно для коленей</div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Полукруги головой + круги плечами</div>
           <div class="ex-sets">60 сек</div>
@@ -576,7 +571,6 @@
         <div class="ex-how">Сядь удобно с прямой спиной. Сделай 5 медленных полукругов головой от плеча к плечу через грудь (голову назад не запрокидывай). Затем 10 широких плавных кругов плечами назад — отлично снимает зажатость шеи и верха спины.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Разминка кистей и предплечий</div>
           <div class="ex-sets">45 сек</div>
@@ -609,7 +603,6 @@
         <div class="ex-how">На четвереньках. Протяни правую руку под корпусом влево, мягко опустив правое плечо и висок на коврик. Задержись на 2–3 секунды на выдохе, вернись и раскрой руку вверх к потолку. Идеально убирает затекание между лопатками.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Поза щенка</div>
           <div class="ex-sets">45-60 сек</div>
@@ -642,7 +635,6 @@
         <div class="ex-how">Лёжа на спине, стопы поставь шире плеч, колени согнуты. Плавно опускай оба колена сначала вправо, затем влево, как дворники машины. Убирает скованность и застой в тазобедренных суставах и пояснице без нагрузки на колени.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">Задняя цепь + голеностоп с полотенцем</div>
           <div class="ex-sets">45 сек/ст.</div>
@@ -653,7 +645,6 @@
         <div class="ex-how">Лёжа на спине, накинь полотенце или резинку на стопу и подними прямую ногу вверх (колено может быть чуть мягким). Сделай 6–8 плавных движений стопой на себя и от себя + круги голеностопом, затем подержи натяжение 20–30 сек. Протягивает всю заднюю линию тела.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">«Бабочка» лёжа на спине</div>
           <div class="ex-sets">60 сек</div>
@@ -664,7 +655,6 @@
         <div class="ex-how">Лёжа на спине, соедини стопы вместе и отпусти колени свободно в стороны под собственным весом. Руки раскинь в стороны ладонями вверх. Полностью расслабь таз, челюсть и живот — дыши медленно и глубоко.</div>
       </div>
       <div class="card">
-        
         <div class="card-head">
           <div class="ex-name">«Крокодил» + полное вытяжение тела</div>
           <div class="ex-sets">40 сек/ст.</div>
