@@ -2,11 +2,12 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#14151a">
 <title>Калистеника — 3 тренировки + мобильность</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=XSUyDOxb64PAISwn8XPAyyilYnE0hgUsQHIfBUrBcHBE12JkA3XElYQFJ-n8pwPKl-H9vLHtfW9Xgilr4_E-NhNfIChygwTWZOxZBRlGQIiNzd5322eve_wQIvDg3TqnUVhDDvu5tnNoj3MlpeW5gqZ3xIK5pYB73_a3hqfLNWNEO9jDavYIsRywa5IWAZR3zaOC4TcCeK67VFibT41--_PKdAgPvPpWo3Lcl_cBTJ42cjgT5CKZ3wTOc_Zt7pVkp6JwvEHpS8Xsl1SJypN6kih7Bay9dSM7pbcjh5aHsYULxr0O-pYReOzot5ewcyZL" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCaE9UazNPR000TmpVd016SmtNRFF5TURBd05qWXlNRGRpTTJKaU1qZzRPREExWm1VM1pXVmpOV0V5TVRWa01tRVNDeElIRVBtal91ampEeGdCJmZpbGVuYW1lPWluZGV4LXYyLmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=8AJRLQYaoY6XhQOXO0LlmsTD3t6E6vP8Hcj5RpXebxgV0SMeGfSE-nKn_3l3AmvxLb1QSqcOKPE9MNKyA9PyjyYr0_z3ttqibgqgv2-zeHpbGa06n4YZlYctAQrASZNJjeWgp8TTQjSmu9VsQZfYQ8G7ZFCVlOB0HF6kfmEMiVc6-RkPPy0ONZZYMUZGaKr_WQvrlXnKGRVdl8xde16ooN4dLS9GnE-Is3gKFSZuEYGfozzbJkdPstOCZAImVxXMiw59NjUDgBcmeEfTvgXH3m2dMz6TuyiDwHRKwmAKFAphWoSbAFeIgXJKS4GpOSQC" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBeE56TTVZemcyT1RSbE5qSXdOR1prTURBd05qWXlNRGRtTm1GbVlUa3hOVEF5TWpjNU1UWTVOVFl3TVdNeU9Ua1NDeElIRVBtal91ampEeGdCJmZpbGVuYW1lPWluZGV4LXYzLmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
   :root{
     --bg:#14151a;
     --bg-grid: rgba(255,255,255,0.035);
@@ -21,28 +22,46 @@
     --stretch:#3A9D78;
     --accent: var(--push);
   }
-  *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;overflow-x:hidden;}
   body{
     background:
       linear-gradient(var(--bg-grid) 1px, transparent 1px) 0 0/100% 28px,
       linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px) 0 0/28px 100%,
       var(--bg);
     color:var(--text);
-    font-family:'Inter',sans-serif;
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
     min-height:100vh;
-    padding-bottom:60px;
+    padding-bottom:calc(60px + env(safe-area-inset-bottom, 0px));
+    -webkit-text-size-adjust:100%;
   }
-  .wrap{max-width:720px;margin:0 auto;padding:28px 18px 0;}
+  .wrap{max-width:720px;margin:0 auto;padding:24px 16px 0;}
 
-  header{padding:6px 4px 22px;border-bottom:1px solid var(--line);}
+  /* Скрытые радиокнопки — вкладки работают даже без JavaScript (iOS Files / Android HTML Viewer) */
+  .tab-radio{
+    position:absolute;
+    opacity:0;
+    width:1px;height:1px;
+    pointer-events:none;
+  }
+
+  #r-chest:checked ~ header,
+  #r-chest:checked ~ main{--accent:var(--push);}
+  #r-pull:checked ~ header,
+  #r-pull:checked ~ main{--accent:var(--pull);}
+  #r-legs:checked ~ header,
+  #r-legs:checked ~ main{--accent:var(--legs);}
+  #r-stretch:checked ~ header,
+  #r-stretch:checked ~ main{--accent:var(--stretch);}
+
+  header{padding:6px 4px 20px;border-bottom:1px solid var(--line);}
   .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:12px;letter-spacing:.14em;color:var(--muted);
-    text-transform:uppercase;
+    font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:11.5px;letter-spacing:.12em;color:var(--muted);
+    text-transform:uppercase;line-height:1.4;
   }
   h1{
-    font-family:'Oswald',sans-serif;
+    font-family:'Oswald','Arial Narrow',Impact,sans-serif;
     font-weight:700;
     font-size:clamp(28px,7vw,40px);
     letter-spacing:.01em;
@@ -58,8 +77,8 @@
     border:1px solid var(--line);
     border-left:3px solid var(--legs);
     border-radius:10px;
-    padding:12px 16px;
-    margin:20px 0 0;
+    padding:12px 14px;
+    margin:16px 0 0;
     font-size:13px;
     color:var(--muted);
     line-height:1.55;
@@ -70,64 +89,88 @@
     display:grid;
     grid-template-columns:repeat(4,1fr);
     gap:8px;
-    margin:22px 0 26px;
+    margin:20px 0 24px;
   }
   .tab{
+    display:block;
     background:var(--surface);
     border:1px solid var(--line);
     border-radius:10px;
-    padding:10px 4px 8px;
+    padding:10px 4px 9px;
     text-align:center;
     cursor:pointer;
     color:var(--muted);
     transition:.18s ease;
     user-select:none;
+    touch-action:manipulation;
+    min-width:0;
   }
   .tab .plate{
     width:32px;height:32px;border-radius:50%;
     margin:0 auto 6px;
     border:3px solid currentColor;
     display:flex;align-items:center;justify-content:center;
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
     font-size:10.5px;font-weight:600;
     color:inherit;
   }
   .tab .code{
-    font-family:'Oswald',sans-serif;font-size:12.5px;
-    letter-spacing:.05em;text-transform:uppercase;
+    font-family:'Oswald','Arial Narrow',sans-serif;font-size:12.5px;
+    letter-spacing:.04em;text-transform:uppercase;
     display:block;color:var(--text);
+    overflow:hidden;text-overflow:ellipsis;
   }
   .tab[data-type="push"]{color:var(--push);}
   .tab[data-type="pull"]{color:var(--pull);}
   .tab[data-type="legs"]{color:var(--legs);}
   .tab[data-type="stretch"]{color:var(--stretch);}
-  .tab.active{
+
+  #r-chest:checked ~ nav.tabs label[for="r-chest"],
+  #r-pull:checked ~ nav.tabs label[for="r-pull"],
+  #r-legs:checked ~ nav.tabs label[for="r-legs"],
+  #r-stretch:checked ~ nav.tabs label[for="r-stretch"]{
     background:var(--surface-2);
     border-color:currentColor;
     box-shadow:0 0 0 1px currentColor inset;
   }
-  .tab.active .plate{background:currentColor;}
-  .tab.active .plate span{color:var(--bg);}
+  #r-chest:checked ~ nav.tabs label[for="r-chest"] .plate,
+  #r-pull:checked ~ nav.tabs label[for="r-pull"] .plate,
+  #r-legs:checked ~ nav.tabs label[for="r-legs"] .plate,
+  #r-stretch:checked ~ nav.tabs label[for="r-stretch"] .plate{
+    background:currentColor;
+  }
+  #r-chest:checked ~ nav.tabs label[for="r-chest"] .plate span,
+  #r-pull:checked ~ nav.tabs label[for="r-pull"] .plate span,
+  #r-legs:checked ~ nav.tabs label[for="r-legs"] .plate span,
+  #r-stretch:checked ~ nav.tabs label[for="r-stretch"] .plate span{
+    color:var(--bg);
+  }
 
   .day{display:none;}
-  .day.active{display:block;animation:fade .25s ease;}
+  #r-chest:checked ~ main #day-chest,
+  #r-pull:checked ~ main #day-back,
+  #r-legs:checked ~ main #day-legs,
+  #r-stretch:checked ~ main #day-stretch{
+    display:block;
+    animation:fade .22s ease;
+  }
   @keyframes fade{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}
 
   .day-title{
-    font-family:'Oswald',sans-serif;
+    font-family:'Oswald','Arial Narrow',sans-serif;
     text-transform:uppercase;
     font-size:22px;font-weight:600;
     letter-spacing:.02em;
     margin-bottom:2px;
   }
-  .day-focus{color:var(--muted);font-size:13px;margin-bottom:18px;}
+  .day-focus{color:var(--muted);font-size:13px;margin-bottom:16px;line-height:1.45;}
 
   .card{
     background:var(--surface);
     border:1px solid var(--line);
     border-left:3px solid var(--accent);
     border-radius:10px;
-    padding:14px 16px;
+    padding:14px 15px;
     margin-bottom:10px;
     position:relative;
   }
@@ -139,24 +182,24 @@
     margin-bottom:6px;
   }
   .ex-name{
-    font-family:'Oswald',sans-serif;
+    font-family:'Oswald','Arial Narrow',sans-serif;
     font-size:16px;letter-spacing:.01em;
     line-height:1.25;
   }
   .ex-tags{display:flex;gap:6px;align-items:center;margin-bottom:6px;flex-wrap:wrap;}
   .tag{
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
     font-size:10.5px;
     border-radius:20px;
-    padding:2px 9px;
-    white-space:nowrap;
+    padding:3px 9px;
+    line-height:1.3;
+    max-width:100%;
   }
   .tag-target{color:var(--bg);background:var(--accent);font-weight:600;}
   .tag-meta{color:var(--muted);background:var(--surface-2);border:1px solid var(--line);}
-  .tag-start{color:var(--muted);background:transparent;border:1px solid var(--line);}
   .ex-sets{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:16px;font-weight:600;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-size:15.5px;font-weight:600;
     text-align:right;color:var(--text);
     white-space:nowrap;
     flex-shrink:0;
@@ -164,14 +207,14 @@
   .ex-how{
     color:var(--muted);
     font-size:13px;
-    line-height:1.5;
+    line-height:1.52;
     border-top:1px solid var(--line);
     padding-top:8px;
     margin-top:8px;
   }
   .priority{
     position:absolute;top:8px;right:8px;
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
     font-size:9px;letter-spacing:.06em;
     color:var(--accent);
     background:rgba(255,255,255,0.04);
@@ -179,42 +222,84 @@
     border-radius:20px;
     padding:2px 7px;
   }
-  .card.has-priority{padding-top:22px;}
+  .card.has-priority{padding-top:24px;}
 
   details{
     background:var(--surface);
     border:1px solid var(--line);
     border-radius:10px;
-    margin-top:22px;
-    padding:14px 16px;
+    margin-top:20px;
+    padding:14px 15px;
   }
   summary{
-    font-family:'Oswald',sans-serif;
+    font-family:'Oswald','Arial Narrow',sans-serif;
     text-transform:uppercase;
     font-size:14px;letter-spacing:.04em;
     cursor:pointer;color:var(--text);
+    padding:2px 0;
+    touch-action:manipulation;
   }
   summary::marker{color:var(--muted);}
   .ref-grid{margin-top:14px;display:grid;gap:14px;}
   .ref-block h3{
-    font-family:'IBM Plex Mono',monospace;
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
     font-size:11px;letter-spacing:.08em;text-transform:uppercase;
     color:var(--muted);margin:0 0 6px;
   }
   table{width:100%;border-collapse:collapse;font-size:13px;}
-  td{padding:5px 0;border-bottom:1px solid var(--line);vertical-align:top;}
-  td:first-child{color:var(--muted);white-space:nowrap;padding-right:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;}
+  td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top;}
+  td:first-child{color:var(--muted);white-space:nowrap;padding-right:12px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;}
   .ref-text{font-size:13px;color:var(--text);line-height:1.5;}
   .ref-text b{color:var(--muted);font-weight:500;}
+
+  /* Адаптация под телефоны (320px–480px) */
+  @media (max-width: 480px){
+    .wrap{padding:16px 12px 0;}
+    header{padding:4px 2px 16px;}
+    .sub{font-size:13.5px;}
+    nav.tabs{
+      grid-template-columns:repeat(2,1fr);
+      gap:8px;
+      margin:16px 0 20px;
+    }
+    .tab{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      padding:10px 8px;
+      min-height:48px;
+    }
+    .tab .plate{
+      margin:0;
+      width:28px;height:28px;
+      font-size:10px;
+      flex-shrink:0;
+    }
+    .tab .code{font-size:13px;}
+    .card{padding:12px 13px;}
+    .card.has-priority{padding-top:26px;}
+    .card-head{
+      flex-wrap:wrap;
+      gap:4px 10px;
+    }
+    .ex-name{font-size:15.5px;}
+    .ex-sets{font-size:14.5px;}
+    .ex-how{font-size:13px;}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <input class="tab-radio" type="radio" name="day-tab" id="r-chest" checked>
+  <input class="tab-radio" type="radio" name="day-tab" id="r-pull">
+  <input class="tab-radio" type="radio" name="day-tab" id="r-legs">
+  <input class="tab-radio" type="radio" name="day-tab" id="r-stretch">
 
   <header>
     <div class="eyebrow">12 недель · калистеника + уличные тренажёры + мобильность</div>
     <h1>СВОЙ<span>/</span>ВЕС</h1>
-    <div class="sub">Три силовые тренировки в неделю с днём отдыха между ними плюс ежедневный или через день комплекс на мобильность и эластичность всего тела дома на коврике. Ноги и растяжка — в щадящем режиме для коленей. Цель: плавный набор мышечной массы, лёгкость в теле и отсутствие затеканий.</div>
+    <div class="sub">Три силовые тренировки в неделю с днём отдыха между ними плюс комплекс на мобильность и эластичность всего тела дома на коврике. Ноги и растяжка — в щадящем режиме для коленей. Цель: плавный набор мышечной массы, лёгкость в теле и отсутствие затеканий.</div>
   </header>
 
   <div class="callout" style="border-left-color:var(--pull)">
@@ -225,8 +310,372 @@
     <b>Плавный набор:</b> калории ~2750 в день (Б: 160 г / Ж: 68 г / У: 360 г), сон 7–9 часов. Взвешивайся утром натощак 3–4 раза в неделю и смотри среднее значение. Цель — прибавлять 250–400 г в неделю. Если вес стоит 2 недели подряд — добавь +150 ккал за счёт углеводов; если растёт быстрее 0,5 кг/неделю — убери 150 ккал.
   </div>
 
-  <nav class="tabs" id="tabs"></nav>
-  <main id="program"></main>
+  <nav class="tabs" aria-label="Дни программы">
+    <label class="tab" for="r-chest" data-type="push"><div class="plate"><span>Пн</span></div><span class="code">ГРУДЬ</span></label>
+    <label class="tab" for="r-pull" data-type="pull"><div class="plate"><span>Ср</span></div><span class="code">СПИНА</span></label>
+    <label class="tab" for="r-legs" data-type="legs"><div class="plate"><span>Пт</span></div><span class="code">НОГИ</span></label>
+    <label class="tab" for="r-stretch" data-type="stretch"><div class="plate"><span>Дом</span></div><span class="code">МОБИЛЬНОСТЬ</span></label>
+  </nav>
+
+  <main>
+    <section class="day" id="day-chest">
+      <div class="day-title">ГРУДЬ + ТРИЦЕПС</div>
+      <div class="day-focus">Грудь / Верх груди / Трицепс / Пресс</div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Отжимания на брусьях</div>
+          <div class="ex-sets">4×6-10</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Грудь, трицепс</span><span class="tag tag-meta">+5 кг между стопами или темп 3 сек вниз</span>
+        </div>
+        <div class="ex-how">Корпус наклонён вперёд, локти слегка в стороны. Опуститься до угла около 90 градусов в локтях, не роняя плечи вперёд, выжать вверх. Усложнение: гантель между стопами (+5 кг), рюкзак с весом или опускание 3 секунды.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Отжимания с ногами на возвышении</div>
+          <div class="ex-sets">3×10-15</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Верх груди, передние дельты</span><span class="tag tag-meta">ноги на 40-60 см выше пола</span>
+        </div>
+        <div class="ex-how">Ноги на возвышении 40-60 см (скамья, бордюр) — это смещает нагрузку на верх груди. Руки чуть шире плеч, тело прямая линия, локти под углом ~45 градусов к корпусу. Опускайся под контролем, не проваливая поясницу.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Сведение резинки перед грудью</div>
+          <div class="ex-sets">3×15-20</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Грудь (изоляция)</span><span class="tag tag-meta">пауза 1 сек в точке сведения</span>
+        </div>
+        <div class="ex-how">Резинка за спиной на уровне груди (за стойку или поперёк спины). Руки слегка согнуты в локтях, угол не меняется. Свести руки дугой перед грудью, задержать на секунду, вернуть с растяжением груди.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Французский жим с гантелью</div>
+          <div class="ex-sets">3×10-12</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Трицепс (масса)</span><span class="tag tag-meta">локти не разводить в стороны</span>
+        </div>
+        <div class="ex-how">Стоя или сидя, держи одну тяжёлую гантель обеими руками над головой (или по гантели в каждой руке). Локти смотрят вверх и не разъезжаются в стороны. Плавно опусти вес за голову до растяжения трицепса и выжми вверх.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Разгибание на трицепс с резинкой</div>
+          <div class="ex-sets">3×12-15</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Трицепс (добивка)</span>
+        </div>
+        <div class="ex-how">Резинка закреплена сверху (на турнике). Разгибать руки вниз до полного выпрямления локтя, локти прижаты к корпусу. Опускать плавно, 2 секунды.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Обратные скручивания</div>
+          <div class="ex-sets">3×15-20</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Нижний пресс</span>
+        </div>
+        <div class="ex-how">Лёжа на спине (или на скамье), руки вдоль тела или держатся за опору над головой. Подтянуть колени к груди, отрывая таз от опоры, без рывка ногами. Опускать медленно.</div>
+      </div>
+    </section>
+    <section class="day" id="day-back">
+      <div class="day-title">СПИНА + БИЦЕПС</div>
+      <div class="day-focus">Широчайшие / Задняя дельта / Бицепс / Предплечья / Пресс</div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Подтягивания широким хватом с резинкой</div>
+          <div class="ex-sets">4×5-8</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Широчайшие, бицепс</span><span class="tag tag-meta">резинка + 2-3 негатива в конце</span>
+        </div>
+        <div class="ex-how">Вис на прямых руках, хват чуть шире плеч, резинка продета под колено или стопу. Подтянуться до подбородка выше перекладины, лопатки вниз-назад, без раскачивания. В последнем подходе: запрыгнуть вверх и опускаться 5 секунд (негатив).</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Подтягивания обратным хватом с резинкой</div>
+          <div class="ex-sets">3×6-10</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Широчайшие, бицепс</span><span class="tag tag-meta">пойдёт раньше широкого хвата</span>
+        </div>
+        <div class="ex-how">Вис, хват обратный на ширине плеч, резинка под коленом или стопой. Подтянуться до подбородка выше перекладины, локти вниз к рёбрам. Хорошо включает широчайшие и бицепс.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Австралийские подтягивания</div>
+          <div class="ex-sets">3×8-12</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Середина спины, задняя дельта</span><span class="tag tag-meta">ноги на возвышении — тяжелее</span>
+        </div>
+        <div class="ex-how">Низкая перекладина на уровне пояса, вис под ней лицом вверх, тело прямая линия, пятки на полу. Подтянуть грудь к перекладине, свести лопатки. Тяжелее: ноги на возвышении. Альтернатива: тяга гантели в наклоне одной рукой.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Разведения гантелей в наклоне</div>
+          <div class="ex-sets">4×15-20</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Задняя дельта</span>
+        </div>
+        <div class="ex-how">Наклон корпуса около 90 градусов в тазобедренном суставе, спина прямая, гантели висят под плечами. Развести гантели в стороны, тянуть локтями, не кистями, и сводить лопатки. Вес лёгкий, без рывков корпусом.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Сгибание рук с гантелями</div>
+          <div class="ex-sets">3×8-12</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Бицепс (база)</span><span class="tag tag-meta">без раскачивания, 2-3 сек вниз</span>
+        </div>
+        <div class="ex-how">Стоя, гантели в руках, ладони развёрнуты вперёд. Локти прижаты к корпусу. Поднять гантели к плечам без раскачивания спиной, задержать на секунду вверху и плавно опустить за 2-3 секунды.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Сгибание Зоттмана</div>
+          <div class="ex-sets">3×10-12</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Бицепс, предплечья</span>
+        </div>
+        <div class="ex-how">Поднять гантели обычным хватом (ладони вверх), в верхней точке развернуть кисти ладонями вниз и медленно опустить в этом положении. Отлично добивает бицепс и предплечья.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Подъём коленей в висе</div>
+          <div class="ex-sets">3×8-15</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Нижний пресс</span>
+        </div>
+        <div class="ex-how">Вис на турнике на прямых руках. Подтянуть согнутые колени к груди, подкручивая таз вверх за счёт пресса, без раскачивания. Когда 15 повторов идут легко — поднимай прямые ноги до горизонтали.</div>
+      </div>
+    </section>
+    <section class="day" id="day-legs">
+      <div class="day-title">НОГИ + ПЛЕЧИ</div>
+      <div class="day-focus">Сначала ноги (щадяще для коленей), затем плечи / Пресс</div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Сгибание ноги назад (уличный тренажёр)</div>
+          <div class="ex-sets">4×12-15</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Задняя поверхность бедра</span><span class="tag tag-meta">первым для прогрева коленей</span>
+        </div>
+        <div class="ex-how">Уличный тренажёр стоя: исходно нога прямая, плавно сгибаешь её назад к ягодицам. Несмотря на ощущение в икрах, главная рабочая мышца здесь — задняя поверхность бедра (бицепс бедра). Делай первым для безопасного прогрева коленей. Пауза 1 сек вверху, опускай за 2-3 сек.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Сведение ног (уличный тренажёр)</div>
+          <div class="ex-sets">3×12-15</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Внутренняя поверхность бедра</span><span class="tag tag-meta">без рывков, пауза 1 сек</span>
+        </div>
+        <div class="ex-how">Уличный тренажёр на внутреннюю поверхность бедра (сведение ног). Двигайся плавно, без инерции и рывков, задерживайся на секунду в точке максимального напряжения. Отлично добавляет общий объём бедру без нагрузки на колени.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Разгибание ноги вперёд (уличный тренажёр)</div>
+          <div class="ex-sets">4×12-15</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Квадрицепс</span><span class="tag tag-meta">комфортная амплитуда, 2-3 сек назад</span>
+        </div>
+        <div class="ex-how">Уличный тренажёр стоя на квадрицепс: нога изначально согнута назад, плавно разгибаешь её вперёд. Работай строго в комфортной безболезненной амплитуде, без резких рывков в нижней точке. Контролируй возврат ноги (2-3 сек).</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Ягодичный мост с гантелью / рюкзаком</div>
+          <div class="ex-sets">3×12-15</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Ягодицы, задняя цепь</span><span class="tag tag-meta">без нагрузки на колени</span>
+        </div>
+        <div class="ex-how">Лёжа на спине (или оперевшись лопатками о скамью), колени согнуты, стопы на ширине плеч, гантель или рюкзак на тазу. Подними таз вверх до прямой линии корпуса, сожми ягодицы на 1-2 секунды и плавно опусти. Нулевая ударная нагрузка на колени.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Жим гантелей над головой</div>
+          <div class="ex-sets">3×8-12</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Передние и средние дельты</span>
+        </div>
+        <div class="ex-how">Гантели у плеч, ладони вперёд, локти чуть впереди корпуса. Выжать вверх над головой до выпрямления рук, не прогибая поясницу: пресс и ягодицы напряжены. Опускать до уровня ушей.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Разведения гантелей в стороны</div>
+          <div class="ex-sets">4×15-20</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Средняя (боковая) дельта</span>
+        </div>
+        <div class="ex-how">Лёгкие гантели, локти чуть согнуты. Поднять через стороны до уровня плеч, мизинец чуть выше большого пальца. Без рывка корпусом, опускать медленно.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Разведение резинки перед грудью</div>
+          <div class="ex-sets">3×20-25</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Задняя дельта</span>
+        </div>
+        <div class="ex-how">Резинка в вытянутых перед грудью руках, хват на ширине плеч. Развести руки в стороны до касания резинкой груди, лопатки сводятся. Корпус неподвижен. Чем короче хват, тем тяжелее.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Боковая планка</div>
+          <div class="ex-sets">3×30-45 сек/ст.</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Косые мышцы, кор</span>
+        </div>
+        <div class="ex-how">Упор на предплечье и стопу сбоку, тело прямая линия, таз не проваливать. Держать на время, затем сменить сторону.</div>
+      </div>
+    </section>
+    <section class="day" id="day-stretch">
+      <div class="day-title">МОБИЛЬНОСТЬ И ЭЛАСТИЧНОСТЬ</div>
+      <div class="day-focus">15–20 мин на коврике · от затеканий, для лёгкости и подвижности всех суставов · бережно для коленей</div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Полукруги головой + круги плечами</div>
+          <div class="ex-sets">60 сек</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Шея, верх спины</span><span class="tag tag-meta">снимает зажимы, голову назад не кидай</span>
+        </div>
+        <div class="ex-how">Сядь удобно с прямой спиной. Сделай 5 медленных полукругов головой от плеча к плечу через грудь (голову назад не запрокидывай). Затем 10 широких плавных кругов плечами назад — отлично снимает зажатость шеи и верха спины.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Разминка кистей и предплечий</div>
+          <div class="ex-sets">45 сек</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Запястья, предплечья</span><span class="tag tag-meta">убирает затекание рук</span>
+        </div>
+        <div class="ex-how">Сидя или стоя на четвереньках, сцепи пальцы в замок и сделай 10 плавных «волн» кистями. Затем поставь ладони на коврик пальцами к себе (или в стороны) и мягко покачайся назад, растягивая запястья и предплечья. Убирает затекание рук.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">Кошка — Корова (волна)</div>
+          <div class="ex-sets">10-12 циклов</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Весь позвоночник</span><span class="tag tag-meta">плавно в ритме дыхания</span>
+        </div>
+        <div class="ex-how">На четвереньках (под колени можно подложить свёрнутый плед). На вдохе плавно прогнись, толкая грудь вперёд; на выдохе округли спину вверх, начиная движение с таза. Представляй, что двигаешь позвоночник волной — это «смазывает» всю спину.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">«Нить в иголку»</div>
+          <div class="ex-sets">8 повт./ст.</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Грудной отдел, лопатки</span><span class="tag tag-meta">пауза 2-3 сек на выдохе</span>
+        </div>
+        <div class="ex-how">На четвереньках. Протяни правую руку под корпусом влево, мягко опустив правое плечо и висок на коврик. Задержись на 2–3 секунды на выдохе, вернись и раскрой руку вверх к потолку. Идеально убирает затекание между лопатками.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Поза щенка</div>
+          <div class="ex-sets">45-60 сек</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Плечи, спина, рёбра</span><span class="tag tag-meta">таз ровно над коленями</span>
+        </div>
+        <div class="ex-how">Из четверенек шагни руками далеко вперёд и мягко опусти грудь к коврику, таз остаётся ровно над коленями (на колени нет давления). Дыши глубоко в рёбра — раскрывает плечи и вытягивает всю спину.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">«Книжка» лёжа на боку</div>
+          <div class="ex-sets">8-10 повт./ст.</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Грудной отдел, грудь</span><span class="tag tag-meta">колени не отрывать от пола</span>
+        </div>
+        <div class="ex-how">Ляг на бок, колени согнуты под 90° и лежат друг на друге (верхнее колено не отрывай от пола). Руки вытянуты вперёд. На выдохе плавно раскрой верхнюю руку дугой назад, провожая её взглядом, как открываешь книгу. Верни обратно.</div>
+      </div>
+      <div class="card has-priority">
+        <div class="priority">приоритет</div>
+        <div class="card-head">
+          <div class="ex-name">«Дворники» бёдрами лёжа</div>
+          <div class="ex-sets">12-16 перек.</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Тазобедренные, поясница</span><span class="tag tag-meta">убирает застой в тазу</span>
+        </div>
+        <div class="ex-how">Лёжа на спине, стопы поставь шире плеч, колени согнуты. Плавно опускай оба колена сначала вправо, затем влево, как дворники машины. Убирает скованность и застой в тазобедренных суставах и пояснице без нагрузки на колени.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">Задняя цепь + голеностоп с полотенцем</div>
+          <div class="ex-sets">45 сек/ст.</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Ноги, стопы, поясница</span><span class="tag tag-meta">работа стопой + мягкое натяжение</span>
+        </div>
+        <div class="ex-how">Лёжа на спине, накинь полотенце или резинку на стопу и подними прямую ногу вверх (колено может быть чуть мягким). Сделай 6–8 плавных движений стопой на себя и от себя + круги голеностопом, затем подержи натяжение 20–30 сек. Протягивает всю заднюю линию тела.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">«Бабочка» лёжа на спине</div>
+          <div class="ex-sets">60 сек</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Таз, пах, расслабление</span><span class="tag tag-meta">без давления на колени</span>
+        </div>
+        <div class="ex-how">Лёжа на спине, соедини стопы вместе и отпусти колени свободно в стороны под собственным весом. Руки раскинь в стороны ладонями вверх. Полностью расслабь таз, челюсть и живот — дыши медленно и глубоко.</div>
+      </div>
+      <div class="card">
+        
+        <div class="card-head">
+          <div class="ex-name">«Крокодил» + полное вытяжение тела</div>
+          <div class="ex-sets">40 сек/ст.</div>
+        </div>
+        <div class="ex-tags">
+          <span class="tag tag-target">Поясница, всё тело</span><span class="tag tag-meta">финальная разгрузка спины</span>
+        </div>
+        <div class="ex-how">Лёжа на спине, руки в стороны. Согни правую ногу и мягко перекинь колено влево к полу, взгляд вправо — держи 30–40 сек, потом на другую сторону. В самом конце вытяни руки за голову, носки от себя и сладко потянись всем телом 20–30 секунд.</div>
+      </div>
+    </section>
+  </main>
 
   <details>
     <summary>Прогрессия, лестницы упражнений, колени, мобильность и отдых</summary>
@@ -279,150 +728,6 @@
       </div>
     </div>
   </details>
-
 </div>
-
-<script>
-const HOWTO = {
-  dip_chest: 'Корпус наклонён вперёд, локти слегка в стороны. Опуститься до угла около 90 градусов в локтях, не роняя плечи вперёд, выжать вверх. Усложнение: гантель между стопами (+5 кг), рюкзак с весом или опускание 3 секунды.',
-  pushup_incline: 'Ноги на возвышении 40-60 см (скамья, бордюр) — это смещает нагрузку на верх груди. Руки чуть шире плеч, тело прямая линия, локти под углом ~45 градусов к корпусу. Опускайся под контролем, не проваливая поясницу.',
-  band_fly: 'Резинка за спиной на уровне груди (за стойку или поперёк спины). Руки слегка согнуты в локтях, угол не меняется. Свести руки дугой перед грудью, задержать на секунду, вернуть с растяжением груди.',
-  french_press: 'Стоя или сидя, держи одну тяжёлую гантель обеими руками над головой (или по гантели в каждой руке). Локти смотрят вверх и не разъезжаются в стороны. Плавно опусти вес за голову до растяжения трицепса и выжми вверх.',
-  triceps_band: 'Резинка закреплена сверху (на турнике). Разгибать руки вниз до полного выпрямления локтя, локти прижаты к корпусу. Опускать плавно, 2 секунды.',
-  reverse_crunch: 'Лёжа на спине (или на скамье), руки вдоль тела или держатся за опору над головой. Подтянуть колени к груди, отрывая таз от опоры, без рывка ногами. Опускать медленно.',
-
-  pull_up: 'Вис на прямых руках, хват чуть шире плеч, резинка продета под колено или стопу. Подтянуться до подбородка выше перекладины, лопатки вниз-назад, без раскачивания. В последнем подходе: запрыгнуть вверх и опускаться 5 секунд (негатив).',
-  chin_up: 'Вис, хват обратный на ширине плеч, резинка под коленом или стопой. Подтянуться до подбородка выше перекладины, локти вниз к рёбрам. Хорошо включает широчайшие и бицепс.',
-  australian_row: 'Низкая перекладина на уровне пояса, вис под ней лицом вверх, тело прямая линия, пятки на полу. Подтянуть грудь к перекладине, свести лопатки. Тяжелее: ноги на возвышении. Альтернатива: тяга гантели в наклоне одной рукой.',
-  rear_delt_fly: 'Наклон корпуса около 90 градусов в тазобедренном суставе, спина прямая, гантели висят под плечами. Развести гантели в стороны, тянуть локтями, не кистями, и сводить лопатки. Вес лёгкий, без рывков корпусом.',
-  bicep_curl: 'Стоя, гантели в руках, ладони развёрнуты вперёд. Локти прижаты к корпусу. Поднять гантели к плечам без раскачивания спиной, задержать на секунду вверху и плавно опустить за 2-3 секунды.',
-  zottman_curl: 'Поднять гантели обычным хватом (ладони вверх), в верхней точке развернуть кисти ладонями вниз и медленно опустить в этом положении. Отлично добивает бицепс и предплечья.',
-  hanging_knee_raise: 'Вис на турнике на прямых руках. Подтянуть согнутые колени к груди, подкручивая таз вверх за счёт пресса, без раскачивания. Когда 15 повторов идут легко — поднимай прямые ноги до горизонтали.',
-
-  street_leg_curl: 'Уличный тренажёр стоя: исходно нога прямая, плавно сгибаешь её назад к ягодицам. Несмотря на ощущение в икрах, главная рабочая мышца здесь — задняя поверхность бедра (бицепс бедра). Делай первым для безопасного прогрева коленей. Пауза 1 сек вверху, опускай за 2-3 сек.',
-  street_adductor: 'Уличный тренажёр на внутреннюю поверхность бедра (сведение ног). Двигайся плавно, без инерции и рывков, задерживайся на секунду в точке максимального напряжения. Отлично добавляет общий объём бедру без нагрузки на колени.',
-  street_leg_ext: 'Уличный тренажёр стоя на квадрицепс: нога изначально согнута назад, плавно разгибаешь её вперёд. Работай строго в комфортной безболезненной амплитуде, без резких рывков в нижней точке. Контролируй возврат ноги (2-3 сек).',
-  glute_bridge: 'Лёжа на спине (или оперевшись лопатками о скамью), колени согнуты, стопы на ширине плеч, гантель или рюкзак на тазу. Подними таз вверх до прямой линии корпуса, сожми ягодицы на 1-2 секунды и плавно опусти. Нулевая ударная нагрузка на колени.',
-  dumbbell_press: 'Гантели у плеч, ладони вперёд, локти чуть впереди корпуса. Выжать вверх над головой до выпрямления рук, не прогибая поясницу: пресс и ягодицы напряжены. Опускать до уровня ушей.',
-  lateral_raise: 'Лёгкие гантели, локти чуть согнуты. Поднять через стороны до уровня плеч, мизинец чуть выше большого пальца. Без рывка корпусом, опускать медленно.',
-  band_pull_apart: 'Резинка в вытянутых перед грудью руках, хват на ширине плеч. Развести руки в стороны до касания резинкой груди, лопатки сводятся. Корпус неподвижен. Чем короче хват, тем тяжелее.',
-  side_plank: 'Упор на предплечье и стопу сбоку, тело прямая линия, таз не проваливать. Держать на время, затем сменить сторону.',
-
-  mob_neck_shoulders: 'Сядь удобно с прямой спиной. Сделай 5 медленных полукругов головой от плеча к плечу через грудь (голову назад не запрокидывай). Затем 10 широких плавных кругов плечами назад — отлично снимает зажатость шеи и верха спины.',
-  mob_wrists: 'Сидя или стоя на четвереньках, сцепи пальцы в замок и сделай 10 плавных «волн» кистями. Затем поставь ладони на коврик пальцами к себе (или в стороны) и мягко покачайся назад, растягивая запястья и предплечья. Убирает затекание рук.',
-  mob_cat_cow: 'На четвереньках (под колени можно подложить свёрнутый плед). На вдохе плавно прогнись, толкая грудь вперёд; на выдохе округли спину вверх, начиная движение с таза. Представляй, что двигаешь позвоночник волной — это «смазывает» всю спину.',
-  mob_thread_needle: 'На четвереньках. Протяни правую руку под корпусом влево, мягко опустив правое плечо и висок на коврик. Задержись на 2–3 секунды на выдохе, вернись и раскрой руку вверх к потолку. Идеально убирает затекание между лопатками.',
-  mob_puppy: 'Из четверенек шагни руками далеко вперёд и мягко опусти грудь к коврику, таз остаётся ровно над коленями (на колени нет давления). Дыши глубоко в рёбра — раскрывает плечи и вытягивает всю спину.',
-  mob_open_book: 'Ляг на бок, колени согнуты под 90° и лежат друг на друге (верхнее колено не отрывай от пола). Руки вытянуты вперёд. На выдохе плавно раскрой верхнюю руку дугой назад, провожая её взглядом, как открываешь книгу. Верни обратно.',
-  mob_windshield: 'Лёжа на спине, стопы поставь шире плеч, колени согнуты. Плавно опускай оба колена сначала вправо, затем влево, как дворники машины. Убирает скованность и застой в тазобедренных суставах и пояснице без нагрузки на колени.',
-  mob_posterior_ankle: 'Лёжа на спине, накинь полотенце или резинку на стопу и подними прямую ногу вверх (колено может быть чуть мягким). Сделай 6–8 плавных движений стопой на себя и от себя + круги голеностопом, затем подержи натяжение 20–30 сек. Протягивает всю заднюю линию тела.',
-  mob_butterfly: 'Лёжа на спине, соедини стопы вместе и отпусти колени свободно в стороны под собственным весом. Руки раскинь в стороны ладонями вверх. Полностью расслабь таз, челюсть и живот — дыши медленно и глубоко.',
-  mob_crocodile_stretch: 'Лёжа на спине, руки в стороны. Согни правую ногу и мягко перекинь колено влево к полу, взгляд вправо — держи 30–40 сек, потом на другую сторону. В самом конце вытяни руки за голову, носки от себя и сладко потянись всем телом 20–30 секунд.'
-};
-
-const DAYS = [
-  {
-    key:'chest', code:'Пн', type:'push', tabLabel:'ГРУДЬ', label:'ГРУДЬ + ТРИЦЕПС', focus:'Грудь / Верх груди / Трицепс / Пресс',
-    items:[
-      {icon:'dip_chest', name:'Отжимания на брусьях', target:'Грудь, трицепс', note:'+5 кг между стопами или темп 3 сек вниз', sets:'4×6-10', priority:true},
-      {icon:'pushup_incline', name:'Отжимания с ногами на возвышении', target:'Верх груди, передние дельты', note:'ноги на 40-60 см выше пола', sets:'3×10-15', priority:true},
-      {icon:'band_fly', name:'Сведение резинки перед грудью', target:'Грудь (изоляция)', note:'пауза 1 сек в точке сведения', sets:'3×15-20'},
-      {icon:'french_press', name:'Французский жим с гантелью', target:'Трицепс (масса)', note:'локти не разводить в стороны', sets:'3×10-12', priority:true},
-      {icon:'triceps_band', name:'Разгибание на трицепс с резинкой', target:'Трицепс (добивка)', sets:'3×12-15'},
-      {icon:'reverse_crunch', name:'Обратные скручивания', target:'Нижний пресс', sets:'3×15-20'}
-    ]
-  },
-  {
-    key:'back', code:'Ср', type:'pull', tabLabel:'СПИНА', label:'СПИНА + БИЦЕПС', focus:'Широчайшие / Задняя дельта / Бицепс / Предплечья / Пресс',
-    items:[
-      {icon:'pull_up', name:'Подтягивания широким хватом с резинкой', target:'Широчайшие, бицепс', note:'резинка + 2-3 негатива в конце', sets:'4×5-8', priority:true},
-      {icon:'chin_up', name:'Подтягивания обратным хватом с резинкой', target:'Широчайшие, бицепс', note:'пойдёт раньше широкого хвата', sets:'3×6-10'},
-      {icon:'australian_row', name:'Австралийские подтягивания', target:'Середина спины, задняя дельта', note:'ноги на возвышении — тяжелее', sets:'3×8-12'},
-      {icon:'rear_delt_fly', name:'Разведения гантелей в наклоне', target:'Задняя дельта', sets:'4×15-20', priority:true},
-      {icon:'bicep_curl', name:'Сгибание рук с гантелями', target:'Бицепс (база)', note:'без раскачивания, 2-3 сек вниз', sets:'3×8-12', priority:true},
-      {icon:'zottman_curl', name:'Сгибание Зоттмана', target:'Бицепс, предплечья', sets:'3×10-12'},
-      {icon:'hanging_knee_raise', name:'Подъём коленей в висе', target:'Нижний пресс', sets:'3×8-15'}
-    ]
-  },
-  {
-    key:'legs', code:'Пт', type:'legs', tabLabel:'НОГИ', label:'НОГИ + ПЛЕЧИ', focus:'Сначала ноги (щадяще для коленей), затем плечи / Пресс',
-    items:[
-      {icon:'street_leg_curl', name:'Сгибание ноги назад (уличный тренажёр)', target:'Задняя поверхность бедра', note:'первым для прогрева коленей', sets:'4×12-15', priority:true},
-      {icon:'street_adductor', name:'Сведение ног (уличный тренажёр)', target:'Внутренняя поверхность бедра', note:'без рывков, пауза 1 сек', sets:'3×12-15'},
-      {icon:'street_leg_ext', name:'Разгибание ноги вперёд (уличный тренажёр)', target:'Квадрицепс', note:'комфортная амплитуда, 2-3 сек назад', sets:'4×12-15', priority:true},
-      {icon:'glute_bridge', name:'Ягодичный мост с гантелью / рюкзаком', target:'Ягодицы, задняя цепь', note:'без нагрузки на колени', sets:'3×12-15'},
-      {icon:'dumbbell_press', name:'Жим гантелей над головой', target:'Передние и средние дельты', sets:'3×8-12', priority:true},
-      {icon:'lateral_raise', name:'Разведения гантелей в стороны', target:'Средняя (боковая) дельта', sets:'4×15-20', priority:true},
-      {icon:'band_pull_apart', name:'Разведение резинки перед грудью', target:'Задняя дельта', sets:'3×20-25'},
-      {icon:'side_plank', name:'Боковая планка', target:'Косые мышцы, кор', sets:'3×30-45 сек/ст.'}
-    ]
-  },
-  {
-    key:'stretch', code:'Дом', type:'stretch', tabLabel:'МОБИЛЬНОСТЬ', label:'МОБИЛЬНОСТЬ И ЭЛАСТИЧНОСТЬ', focus:'15–20 мин на коврике · от затеканий, для лёгкости и подвижности всех суставов · бережно для коленей',
-    items:[
-      {icon:'mob_neck_shoulders', name:'Полукруги головой + круги плечами', target:'Шея, верх спины', note:'снимает зажимы, голову назад не кидай', sets:'60 сек'},
-      {icon:'mob_wrists', name:'Разминка кистей и предплечий', target:'Запястья, предплечья', note:'убирает затекание рук', sets:'45 сек'},
-      {icon:'mob_cat_cow', name:'Кошка — Корова (волна)', target:'Весь позвоночник', note:'плавно в ритме дыхания', sets:'10-12 циклов', priority:true},
-      {icon:'mob_thread_needle', name:'«Нить в иголку»', target:'Грудной отдел, лопатки', note:'пауза 2-3 сек на выдохе', sets:'8 повт./ст.', priority:true},
-      {icon:'mob_puppy', name:'Поза щенка', target:'Плечи, спина, рёбра', note:'таз ровно над коленями', sets:'45-60 сек'},
-      {icon:'mob_open_book', name:'«Книжка» лёжа на боку', target:'Грудной отдел, грудь', note:'колени не отрывать от пола', sets:'8-10 повт./ст.', priority:true},
-      {icon:'mob_windshield', name:'«Дворники» бёдрами лёжа', target:'Тазобедренные, поясница', note:'убирает застой в тазу', sets:'12-16 перек.', priority:true},
-      {icon:'mob_posterior_ankle', name:'Задняя цепь + голеностоп с полотенцем', target:'Ноги, стопы, поясница', note:'работа стопой + мягкое натяжение', sets:'45 сек/ст.'},
-      {icon:'mob_butterfly', name:'«Бабочка» лёжа на спине', target:'Таз, пах, расслабление', note:'без давления на колени', sets:'60 сек'},
-      {icon:'mob_crocodile_stretch', name:'«Крокодил» + полное вытяжение тела', target:'Поясница, всё тело', note:'финальная разгрузка спины', sets:'40 сек/ст.'}
-    ]
-  }
-];
-
-const tabsEl = document.getElementById('tabs');
-const programEl = document.getElementById('program');
-
-DAYS.forEach((day, i) => {
-  const tab = document.createElement('div');
-  tab.className = 'tab' + (i===0 ? ' active' : '');
-  tab.dataset.type = day.type;
-  tab.dataset.key = day.key;
-  tab.innerHTML = `<div class="plate"><span>${day.code}</span></div><span class="code">${day.tabLabel}</span>`;
-  tab.addEventListener('click', () => selectDay(day.key));
-  tabsEl.appendChild(tab);
-
-  const section = document.createElement('section');
-  section.className = 'day' + (i===0 ? ' active' : '');
-  section.id = 'day-' + day.key;
-
-  let cardsHTML = '';
-  day.items.forEach(it => {
-    cardsHTML += `
-      <div class="card${it.priority ? ' has-priority':''}">
-        ${it.priority ? '<div class="priority">приоритет</div>' : ''}
-        <div class="card-head">
-          <div class="ex-name">${it.name}</div>
-          <div class="ex-sets">${it.sets}</div>
-        </div>
-        <div class="ex-tags">
-          ${it.target ? `<span class="tag tag-target">${it.target}</span>` : ''}
-          ${it.note ? `<span class="tag tag-meta">${it.note}</span>` : ''}
-          ${it.start ? `<span class="tag tag-start">старт ${it.start}</span>` : ''}
-        </div>
-        <div class="ex-how">${HOWTO[it.icon] || ''}</div>
-      </div>`;
-  });
-
-  section.innerHTML = `
-    <div class="day-title">${day.label}</div>
-    <div class="day-focus">${day.focus}</div>
-    ${cardsHTML}
-  `;
-  programEl.appendChild(section);
-});
-
-function selectDay(key){
-  const day = DAYS.find(d => d.key === key);
-  document.documentElement.style.setProperty('--accent', `var(--${day.type})`);
-  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.key === key));
-  document.querySelectorAll('.day').forEach(s => s.classList.toggle('active', s.id === 'day-' + key));
-}
-selectDay(DAYS[0].key);
-</script>
 </body>
 </html>
